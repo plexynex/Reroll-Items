@@ -1036,9 +1036,13 @@ window.REROLL_DATA = {
       shirt: { id: "111276888176563", image: "https://tr.rbxcdn.com/180DAY-9284b9720e67d5799010e43ea78573e7/420/420/Shirt/Webp/noFilter" },
       pants: { id: "85937521259746", image: "https://tr.rbxcdn.com/180DAY-3456daf607ad417569e3305a83486873/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "unknown", name: "Mystery Set",
+    { rarity: "unknown", name: "Name",
       shirt: { id: "71763211284719", image: "https://tr.rbxcdn.com/180DAY-65808386e6b0b4c6ab4bd38b95fe03e1/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "96363340844754", image: "https://tr.rbxcdn.com/180DAY-56352b45b367a49b0c3aea6f4ec27f1d/420/420/Pants/Webp/noFilter" } }
+      pants: { id: "96363340844754", image: "https://tr.rbxcdn.com/180DAY-56352b45b367a49b0c3aea6f4ec27f1d/420/420/Pants/Webp/noFilter" } },
+
+    { rarity: "unknown", name: "Name",
+      shirt: { id: "16753788629", image: "https://tr.rbxcdn.com/180DAY-0e18cb5a97892996eac36407cdc8644c/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "15222035720", image: "https://tr.rbxcdn.com/180DAY-fabac2aea850d32dfd73a4c597e7b97a/420/420/Pants/Webp/noFilter" } },
   ]
 },
 
@@ -1090,8 +1094,9 @@ window.REROLL_DATA = {
         { rarity: "common",   id: "96659055480921", image: "https://tr.rbxcdn.com/180DAY-cd7822b7717e47ceaaad2d18796893d7/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "17402398320", image: "https://tr.rbxcdn.com/180DAY-dc9ea670c14c5815ad638175fd2bb764/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "135751999163477", image: "https://tr.rbxcdn.com/180DAY-f0b20fa15d9da55adbd5edc9db149353/420/420/NeckAccessory/Webp/noFilter" },
-        { rarity: "common",   id: "", image: "" },
-        { rarity: "uncommon", id: "2201",            image: PH.accessory }
+        { rarity: "common",   id: "4378579302", image: "https://tr.rbxcdn.com/180DAY-deb6401b8c70d8451d0a4b4995871d46/420/420/NeckAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "84610099159441", image: "https://tr.rbxcdn.com/180DAY-bcd9d9786a6736026d91490b5bee87d1/420/420/NeckAccessory/Webp/noFilter" },
+        { rarity: "uncommon", id: "", image: "" }
       ]
     },
     {
@@ -1119,7 +1124,7 @@ window.REROLL_DATA = {
         { rarity: "common",   id: "102430935261340", image: "https://tr.rbxcdn.com/180DAY-6043d504c23d0ff53545fb8da0998e86/420/420/WaistAccessory/Webp/noFilter" },
         { rarity: "common",   id: "17507984431", image: "https://tr.rbxcdn.com/180DAY-c53f95d6d7598e73f87af8b64bbcee04/420/420/WaistAccessory/Webp/noFilter" },
         { rarity: "common",   id: "138038800615707", image: "https://tr.rbxcdn.com/180DAY-dbb6d747ecf24def132130e0c9ac486c/420/420/WaistAccessory/Webp/noFilter" },
-        { rarity: "uncommon", id: "5201",            image: PH.accessory }
+        { rarity: "uncommon", id: "136579430206020", image: "https://tr.rbxcdn.com/180DAY-98b46ffefa4e414682478e0de78fdbca/420/420/WaistAccessory/Webp/noFilter" }
       ]
     },
     {
@@ -1162,6 +1167,12 @@ window.REROLL_DATA = {
         { rarity: "epic",    id: "120761274498723",  image: "https://tr.rbxcdn.com/180DAY-b83773c4cfa7f82723558a6d58286206/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",    id: "94225724558831",   image: "https://tr.rbxcdn.com/180DAY-c2746ec2bf858e53dcc7825fce3ce1b4/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",    id: "17332551736",      image: "https://tr.rbxcdn.com/180DAY-83ae00c5765a9eaca7a46e020e7a6367/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "epic",    id: "134195868989788",  image: "https://tr.rbxcdn.com/180DAY-a6f8ba378e6e55c3322a4000606d8066/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "epic",    id: "16896841232",  image: "https://tr.rbxcdn.com/180DAY-82fac3437bff8c4bbb6afc3b4774234c/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "epic",    id: "16067693675",  image: "https://tr.rbxcdn.com/180DAY-512fb3dcd585c0872acc0bd571e9d60f/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "epic",    id: "14425359407",  image: "https://tr.rbxcdn.com/180DAY-5ebb71923acd051bdcd32df8d40fb5ef/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "epic",    id: "",  image: "" },
+        { rarity: "epic",    id: "",  image: "" },
 
         { rarity: "legend",  id: "94135626453568",   image: "https://tr.rbxcdn.com/180DAY-89b679ca0ce32e621f58e3af9ce01f61/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "legend",  id: "135994124276740",  image: "https://tr.rbxcdn.com/180DAY-4559011b24fe4c06b44d17a2551d5c57/420/420/HairAccessory/Webp/noFilter" },
@@ -1197,8 +1208,8 @@ window.REROLL_DATA = {
     { rarity: "uncommon", id: "174701902170677", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-CE69CF5458FF19315A571869CB550553-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "uncommon", id: "230320633522765", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-53FF79EA6F415EEF8E4958451E41028D-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "uncommon", id: "63058181870171", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-89C28F1506D8F75096F40CC79AE451C3-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
-    { rarity: "uncommon", id: "", image: "" },
-    { rarity: "uncommon", id: "", image: "" },
+    { rarity: "uncommon", id: "222505990788980", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-BAC9C18B167490DECB24CD7C94F3164C-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "uncommon", id: "224096283009972", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-2729F18BD0BCB9C38F86CABE75FF0696-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "uncommon", id: "", image: "" },
     { rarity: "uncommon", id: "", image: "" },
     { rarity: "uncommon", id: "", image: "" },
@@ -1206,13 +1217,18 @@ window.REROLL_DATA = {
     { rarity: "uncommon", id: "", image: "" },
 
     { rarity: "epic",    id: "150214440902632", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-5680420CDB6A2C3E327C3A13DAA9CCEF-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
-    { rarity: "epic",    id: "", image: "" },
-    { rarity: "epic",    id: "", image: "" },
+    { rarity: "epic",    id: "240193424120028", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-F9243C5D6B3FA7289F2F60C54F5E34A6-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "epic",    id: "50385477524510", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-9E6416F1A64A19EB33D46A22AC170ABB-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "epic",    id: "", image: "" },
     { rarity: "epic",    id: "", image: "" },
     { rarity: "epic",    id: "", image: "" },
     { rarity: "epic",    id: "277121821014270", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-25D938941047BB60C8F7D1CDA9A61317-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
 
+    { rarity: "legend",  id: "200536876399556", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-5862331F6156407AD7698EB4B09EDD29-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "legend",  id: "76015075256293", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-90B1719505E59970F7E9E411B85DC1B7-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "legend",  id: "", image: "" },
+    { rarity: "legend",  id: "", image: "" },
+    { rarity: "legend",  id: "", image: "" },
     { rarity: "legend",  id: "228336922729969", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-D05CC93AB0733FF21E026D1613AA7043-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "legend",  id: "195562370295373", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-328367335481E7949055714826F7C2D2-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "legend",  id: "22479354575838", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-14F5072F183A4288D22CF75D71E0E780-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
@@ -1221,7 +1237,12 @@ window.REROLL_DATA = {
     { rarity: "unknown", id: "132921897850212", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-86EE4778012DF6CFAB4CDADD0649B118-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "unknown", id: "106776207100223", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-411C1EC64E90157453A0BEB2B48030B4-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
     { rarity: "unknown", id: "126479946916984", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-CB941ADFD5D50B7FE0CA5583EC8ACC7B-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
-    { rarity: "unknown", id: "107093364284669", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-2AEF0C61E3478891840948BEB7548B04-Png/420/420/DynamicHeadCostume/Webp/noFilter" }
+    { rarity: "unknown", id: "107093364284669", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-2AEF0C61E3478891840948BEB7548B04-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "unknown", id: "61369752896204", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-FC8FD165C45F867EF6CFAC69745A6AE4-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "unknown", id: "150634459195278", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-61F94F6539B3B6309CDA284BA6419853-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "unknown", id: "84690563071489", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-89C3307C8178B1A900DF48791C829BB0-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "unknown", id: "58083395011739", image: "https://tr.rbxcdn.com/30DAY-DynamicHeadCostume-BA57E705603CA65E8FE688BA9F2B1851-Png/420/420/DynamicHeadCostume/Webp/noFilter" },
+    { rarity: "unknown", id: "", image: "" },
   ]
 },
 {
@@ -1245,9 +1266,30 @@ window.REROLL_DATA = {
       shirt: { id: "71763211284719", image: "https://tr.rbxcdn.com/180DAY-65808386e6b0b4c6ab4bd38b95fe03e1/420/420/Shirt/Webp/noFilter" },
       pants: { id: "95011091467628", image: "https://tr.rbxcdn.com/180DAY-224a6040be0d8a178ea408613743bd40/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "unknown", name: "Mystery Set",
+    { rarity: "unknown", name: "Nama",
+      shirt: { id: "124306264241954", image: "https://tr.rbxcdn.com/180DAY-85a7cb280005225e4cfd64dc2d87d372/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "12493237188", image: "https://tr.rbxcdn.com/180DAY-71ef97305e82af2afa5f2c619603f639/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "unknown", name: "Nama",
+      shirt: { id: "16753788629", image: "https://tr.rbxcdn.com/180DAY-0e18cb5a97892996eac36407cdc8644c/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "8607545907", image: "https://tr.rbxcdn.com/180DAY-07d82ab3d1d750fe89dda682226c06c6/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "unknown", name: "Nama",
+      shirt: { id: "17223659532", image: "https://tr.rbxcdn.com/180DAY-6baf6b9cc3e349d520c81edae15c818c/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "7783996124", image: "https://tr.rbxcdn.com/180DAY-775c07ba9c07b5289a1ddc245aa22a90/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "unknown", name: "Nama",
+      shirt: { id: "102007492582992", image: "https://tr.rbxcdn.com/180DAY-01094f4eda34af2e531f9bba9774bc6b/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "133599110473579", image: "https://tr.rbxcdn.com/180DAY-679758bf55518f50e3f16d409384bca1/420/420/Pants/Webp/noFilter" } },
+
+      { rarity: "unknown", name: "Nama",
+      shirt: { id: "12663822471", image: "https://tr.rbxcdn.com/180DAY-52d4c495b35998c809d27f8edafffdd4/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "125695565295118", image: "https://tr.rbxcdn.com/180DAY-64ba2344ab9c7a4674fab3832dc2024a/420/420/Pants/Webp/noFilter" } },
+
+      { rarity: "unknown", name: "Nama",
       shirt: { id: "", image: "" },
-      pants: { id: "", image: "" } }
+      pants: { id: "", image: "" } },
+
   ]
 },
 
@@ -1257,8 +1299,15 @@ window.REROLL_DATA = {
       title: "Head Aksesoris", subtitle: "Aksesoris Kepala", icon: "head",
       placeholder: "accessory",
       items: [
-        { rarity: "common",   id: "12092086350", image: PH.accessory },
-        { rarity: "uncommon", id: "6002",        image: PH.accessory }
+        { rarity: "common",   id: "7852865776", image: "https://tr.rbxcdn.com/180DAY-4638165d9a4955fa076e4cfb21adb283/420/420/Hat/Webp/noFilter" },
+        { rarity: "common",   id: "", image: "" },
+        { rarity: "uncommon",   id: "17182247316", image: "https://tr.rbxcdn.com/180DAY-4f708ad7d5db0c374e2532bf7e96c16f/420/420/Hat/Webp/noFilter" },
+        { rarity: "uncommon",   id: "96859530947838", image: "https://tr.rbxcdn.com/180DAY-51ee5ca112bcf66214152888ee141c99/420/420/Hat/Webp/noFilter" },
+        { rarity: "epic",   id: "72635249575748", image: "https://tr.rbxcdn.com/180DAY-8024d64ca7677214328da5d5217defa8/420/420/Hat/Webp/noFilter" },
+        { rarity: "epic",   id: "11668603778", image: "https://tr.rbxcdn.com/180DAY-0a68bab1bd61b4d1726b28a36395f530/420/420/Hat/Webp/noFilter" },
+        { rarity: "common",   id: "83019188738912", image: "https://tr.rbxcdn.com/180DAY-1fdefc4bc0ef9ea929bb63d8441c0bdc/420/420/Hat/Webp/noFilter" },
+        { rarity: "Unknown",   id: "78341423295233", image: "https://tr.rbxcdn.com/180DAY-a793079fb2f2493032a60e0b20e73b20/420/420/Hat/Webp/noFilter" },
+        { rarity: "legend", id: "102085951637372", image: "https://tr.rbxcdn.com/180DAY-7b99ba3a104fa51852c81ded54616815/420/420/Hat/Webp/noFilter" },
       ]
     },
     {
@@ -1266,8 +1315,18 @@ window.REROLL_DATA = {
       title: "Face Aksesoris", subtitle: "Aksesoris Wajah", icon: "face",
       placeholder: "accessory",
       items: [
-        { rarity: "common",   id: "17165131496", image: PH.accessory },
-        { rarity: "uncommon", id: "1202",        image: PH.accessory }
+        { rarity: "common",   id: "95273284167511", image: "https://tr.rbxcdn.com/180DAY-58d6efff5729c3dba3a5157519a64b76/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "86227503191734", image: "https://tr.rbxcdn.com/180DAY-3cc71980d8ee09633cb029a641c020b1/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "73639179290451", image: "https://tr.rbxcdn.com/180DAY-9cc11b75f4df6b6551cbfebecf6e602d/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "109208826117988", image: "https://tr.rbxcdn.com/180DAY-9b6714368952b04fb9b2a4d7eaea22c8/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "81099194455609", image: "https://tr.rbxcdn.com/180DAY-a52c25f62e7a9489d7a35af93b3a585f/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "12583811653", image: "https://tr.rbxcdn.com/180DAY-e17a9903f5acd721ef902d157e0c4c1e/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "129832636455575", image: "https://tr.rbxcdn.com/180DAY-0a2618bb6fcf2aefc51fcfc5f1691c51/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "99699552865750", image: "https://tr.rbxcdn.com/180DAY-f10775a1b63d8edf0accc6e9e757daf3/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "16571726742", image: "https://tr.rbxcdn.com/180DAY-098c303578a419a667ed7b8ba27ca09d/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "14761459301", image: "https://tr.rbxcdn.com/180DAY-7f2cf6575a3285ce8de61d5145cf304a/420/420/FaceAccessory/Webp/noFilter" },
+        { rarity: "common",   id: "", image: "" },
+        { rarity: "uncommon", id: "15632819149", image: "https://tr.rbxcdn.com/180DAY-7fed62d4e0e0eef1b824cd82a2b32e9c/420/420/FaceAccessory/Webp/noFilter" }
       ]
     },
     {
@@ -1284,7 +1343,7 @@ window.REROLL_DATA = {
         { rarity: "common",   id: "72372465184645", image: "https://tr.rbxcdn.com/180DAY-51fbba5a9301ed38feab8b1a804d72a1/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "135751999163477", image: "https://tr.rbxcdn.com/180DAY-f0b20fa15d9da55adbd5edc9db149353/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "", image: "" },
-        { rarity: "uncommon", id: "2202",            image: PH.accessory }
+        { rarity: "uncommon", id: "", image: "" }
       ]
     },
     {
@@ -1301,8 +1360,8 @@ window.REROLL_DATA = {
       title: "Waist Aksesoris", subtitle: "Aksesoris Pinggang", icon: "waist",
       placeholder: "accessory",
       items: [
-        { rarity: "common",   id: "5103", image: PH.accessory },
-        { rarity: "uncommon", id: "5202", image: PH.accessory }
+        { rarity: "common",   id: "17751644492", image: "https://tr.rbxcdn.com/180DAY-99ae47ce3309b8627b35176ef49dd65a/420/420/WaistAccessory/Webp/noFilter" },
+        { rarity: "uncommon", id: "5202", image: "" }
       ]
     },
     {
