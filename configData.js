@@ -943,23 +943,23 @@ window.REROLL_DATA = {
         { rarity: "common",   id: "107271393538671",  image: "https://tr.rbxcdn.com/180DAY-64ae0a0b3c3c86dbc6237bb321b0d29d/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "common",   id: "16570602756",      image: "https://tr.rbxcdn.com/180DAY-37dac367cbdbbc4c2d19d43415af4aba/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "common",   id: "105101736126764",  image: "https://tr.rbxcdn.com/180DAY-2b38795681f5b821f9fe16c04912d1e6/420/420/HairAccessory/Webp/noFilter" },
-        { rarity: "common",   id: "76105119216006",   image: "https://tr.rbxcdn.com/180DAY-7042cb2d551d1c5ffee71d4ecbb13d39/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "common",   id: "114499831108202",  image: "https://tr.rbxcdn.com/180DAY-8f173ad50498bf89984ca175db4ad8f3/420/420/HairAccessory/Webp/noFilter" },
+        { rarity: "common",  id: "107130020643137",  image: "https://tr.rbxcdn.com/180DAY-ecc4b8916cd6ac096faedffb1c125afd/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "common",   id: "135506916870785",  image: "https://tr.rbxcdn.com/180DAY-2cdaf572adc6b9296fac49099680cb45/420/420/HairAccessory/Webp/noFilter" },
-
+        
         { rarity: "epic",     id: "13433250227",      image: "https://tr.rbxcdn.com/180DAY-4cf12a193413c791dc81d1944cc1a678/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",     id: "93604871172898",   image: "https://tr.rbxcdn.com/180DAY-715ce17432db06ff5afd2928c29adbfb/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",     id: "137845197037280",  image: "https://tr.rbxcdn.com/180DAY-5a55a7a7f454c87e922d3f6beeefa5cf/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",     id: "13935245386",      image: "https://tr.rbxcdn.com/180DAY-61345cb12320ca0e44d7ff9ffa9e404e/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",     id: "81925899554541",   image: "https://tr.rbxcdn.com/180DAY-03f67b5e86364d8e8defde592e2940fa/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "epic",     id: "75270474148686",   image: "https://tr.rbxcdn.com/180DAY-e0989480bce7fd166f84142209ac1cfd/420/420/HairAccessory/Webp/noFilter" },
-
+        
         { rarity: "legend",   id: "116773763268018",  image: "https://tr.rbxcdn.com/180DAY-3058f61a895766f551713f791f08a5a9/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "legend",   id: "97042702952729",   image: "https://tr.rbxcdn.com/180DAY-a8838aa3c1b07ecbb554b213151b45c2/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "legend",   id: "122489049429835",  image: "https://tr.rbxcdn.com/180DAY-602a69490f11084a8f75df2f2e836309/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "legend",   id: "89956792470838",   image: "https://tr.rbxcdn.com/180DAY-548be7ecf39d1ae31b27be14fdff9e8c/420/420/HairAccessory/Webp/noFilter" },
-
-        { rarity: "unknown",  id: "107130020643137",  image: "https://tr.rbxcdn.com/180DAY-ecc4b8916cd6ac096faedffb1c125afd/420/420/HairAccessory/Webp/noFilter" },
+        
+        { rarity: "unknown",  id: "76105119216006",   image: "https://tr.rbxcdn.com/180DAY-7042cb2d551d1c5ffee71d4ecbb13d39/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "unknown",  id: "120448962369730",  image: "https://tr.rbxcdn.com/180DAY-c908148f0cf3bcb487510486a2fcf11b/420/420/HairAccessory/Webp/noFilter" },
         { rarity: "unknown",  id: "110776323179739",  image: "https://tr.rbxcdn.com/180DAY-1184fb78704dce069df60a74387fe5ea/420/420/HairAccessory/Webp/noFilter" }
       ]
@@ -1020,29 +1020,71 @@ window.REROLL_DATA = {
   title: "Uniform", subtitle: "Shirt + Pants (Satu Set)", icon: "uniform",
   placeholder: { shirt: "shirt", pants: "pants" },
   items: [
-    { rarity: "common", name: "Default",
+    { rarity: "common", name: "basic",
       shirt: { id: "99274284058977", image: "https://tr.rbxcdn.com/180DAY-adb8131cf0a9546fc7b46eee9e591844/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "109646850280151", image: "https://tr.rbxcdn.com/180DAY-548d1973a051f1b357d6df96963b6f4f/420/420/Pants/Webp/noFilter" } },  
+
+{ rarity: "common", name: "berandal",
+      shirt: { id: "16297746958", image: "https://tr.rbxcdn.com/180DAY-3c6b0750e11385ed0815569cae1f3d8c/420/420/Shirt/Webp/noFilter" },
       pants: { id: "109646850280151", image: "https://tr.rbxcdn.com/180DAY-548d1973a051f1b357d6df96963b6f4f/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "uncommon", name: "School set 1",
+  { rarity: "uncommon", name: "Pramuka",
+      shirt: { id: "113669685941259", image: "https://tr.rbxcdn.com/180DAY-cc9f7097035810f2373ec9029a17f086/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "127634802656605", image: "https://tr.rbxcdn.com/180DAY-f8a3a73f6b3f0149993fba5f06bf6612/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "uncommon", name: "Batik",
+      shirt: { id: "8466042634", image: "https://tr.rbxcdn.com/180DAY-705cf8b7f20b19e0ef2b81e49ebd3121/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "6378221083", image: "https://tr.rbxcdn.com/180DAY-5f5e040785a255c5951a28c58dbee57f/420/420/Pants/Webp/noFilter" } },
+
+      { rarity: "uncommon", name: "School set 1",
+      shirt: { id: "101446907611235", image: "https://tr.rbxcdn.com/180DAY-7429d3bdbab3b7f2842cabf1a6e4222c/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "109646850280151", image: "https://tr.rbxcdn.com/180DAY-548d1973a051f1b357d6df96963b6f4f/420/420/Pants/Webp/noFilter" } },
+
+ { rarity: "uncommon", name: "guru",
+      shirt: { id: "136723350540913", image: "https://tr.rbxcdn.com/180DAY-fbafbb435476e6db2e85d25a13cd1ce9/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "6378221083", image: "https://tr.rbxcdn.com/180DAY-5f5e040785a255c5951a28c58dbee57f/420/420/Pants/Webp/noFilter" } },
+      
+    { rarity: "epic", name: "School set 1",
       shirt: { id: "115741503077759", image: "https://tr.rbxcdn.com/180DAY-bd726421f5b9a1564a70ececfc12e572/420/420/Shirt/Webp/noFilter" },
       pants: { id: "77963100856365", image: "https://tr.rbxcdn.com/180DAY-59ae2898a5b7d027fc0c6f3b502c4141/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "epic", name: "Samurai Set 2",
-      shirt: { id: "135116325860392", image: "https://tr.rbxcdn.com/180DAY-f5b57a484f3d2e9ad3afbf28a9dc77ff/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "17122896197", image: "https://tr.rbxcdn.com/180DAY-945cb08ded6ff5806e27344efd73125f/420/420/Pants/Webp/noFilter" } },
+      { rarity: "epic", name: "School set 1",
+      shirt: { id: "132494407511812", image: "https://tr.rbxcdn.com/180DAY-10efdd75dd0c9f6c22b3f932962a7ffc/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "9997243446585", image: "https://tr.rbxcdn.com/180DAY-44bb6862882818f8cf6ffea3563daf1f/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "legend", name: "School Set 3",
-      shirt: { id: "111276888176563", image: "https://tr.rbxcdn.com/180DAY-9284b9720e67d5799010e43ea78573e7/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "85937521259746", image: "https://tr.rbxcdn.com/180DAY-3456daf607ad417569e3305a83486873/420/420/Pants/Webp/noFilter" } },
+      { rarity: "epic", name: "School set 1",
+      shirt: { id: "136369440189796", image: "https://tr.rbxcdn.com/180DAY-d18f339eef06a78ab1993705f28c5ed3/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "74892917328276", image: "https://tr.rbxcdn.com/180DAY-5ad78efb15950a41c2dcb786180d0642/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "unknown", name: "Name",
-      shirt: { id: "71763211284719", image: "https://tr.rbxcdn.com/180DAY-65808386e6b0b4c6ab4bd38b95fe03e1/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "96363340844754", image: "https://tr.rbxcdn.com/180DAY-56352b45b367a49b0c3aea6f4ec27f1d/420/420/Pants/Webp/noFilter" } },
+      { rarity: "epic", name: "School Set 3",
+        shirt: { id: "111276888176563", image: "https://tr.rbxcdn.com/180DAY-9284b9720e67d5799010e43ea78573e7/420/420/Shirt/Webp/noFilter" },
+        pants: { id: "85937521259746", image: "https://tr.rbxcdn.com/180DAY-3456daf607ad417569e3305a83486873/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "unknown", name: "Name",
-      shirt: { id: "16753788629", image: "https://tr.rbxcdn.com/180DAY-0e18cb5a97892996eac36407cdc8644c/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "15222035720", image: "https://tr.rbxcdn.com/180DAY-fabac2aea850d32dfd73a4c597e7b97a/420/420/Pants/Webp/noFilter" } },
+        { rarity: "legend", name: "Name",
+          shirt: { id: "71763211284719", image: "https://tr.rbxcdn.com/180DAY-65808386e6b0b4c6ab4bd38b95fe03e1/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "96363340844754", image: "https://tr.rbxcdn.com/180DAY-56352b45b367a49b0c3aea6f4ec27f1d/420/420/Pants/Webp/noFilter" } },
+
+          { rarity: "legend", name: "Name",
+          shirt: { id: "137692892839768", image: "https://tr.rbxcdn.com/180DAY-e242d958047bfa55725d493792ef6d34/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "118147777551608", image: "https://tr.rbxcdn.com/180DAY-0517f4f36cce780cd5ad10bc4a3f4534/420/420/Pants/Webp/noFilter" } },
+
+          { rarity: "legend", name: "Name",
+          shirt: { id: "121346972488930", image: "https://tr.rbxcdn.com/180DAY-d981c84f50bd374ffa38c972424e96e1/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "91954074548597", image: "https://tr.rbxcdn.com/180DAY-b5af42854bbfa624aba6e4977242aebf/420/420/Pants/Webp/noFilter" } },
+
+          { rarity: "legend", name: "Name",
+          shirt: { id: "139843867730186", image: "https://tr.rbxcdn.com/180DAY-1e9c2f20a699f0b597709e8dde217f86/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "75898423120869", image: "https://tr.rbxcdn.com/180DAY-f237f04e78645d2f3fbee3e4a10aaedb/420/420/Pants/Webp/noFilter" } },
+
+          { rarity: "legend", name: "Name",
+            shirt: { id: "16753788629", image: "https://tr.rbxcdn.com/180DAY-0e18cb5a97892996eac36407cdc8644c/420/420/Shirt/Webp/noFilter" },
+            pants: { id: "15222035720", image: "https://tr.rbxcdn.com/180DAY-fabac2aea850d32dfd73a4c597e7b97a/420/420/Pants/Webp/noFilter" } },
+        
+        { rarity: "unknown", name: "elite",
+          shirt: { id: "135116325860392", image: "https://tr.rbxcdn.com/180DAY-f5b57a484f3d2e9ad3afbf28a9dc77ff/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "17122896197", image: "https://tr.rbxcdn.com/180DAY-945cb08ded6ff5806e27344efd73125f/420/420/Pants/Webp/noFilter" } },
+        
+
   ]
 },
 
@@ -1096,7 +1138,8 @@ window.REROLL_DATA = {
         { rarity: "common",   id: "135751999163477", image: "https://tr.rbxcdn.com/180DAY-f0b20fa15d9da55adbd5edc9db149353/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "4378579302", image: "https://tr.rbxcdn.com/180DAY-deb6401b8c70d8451d0a4b4995871d46/420/420/NeckAccessory/Webp/noFilter" },
         { rarity: "common",   id: "84610099159441", image: "https://tr.rbxcdn.com/180DAY-bcd9d9786a6736026d91490b5bee87d1/420/420/NeckAccessory/Webp/noFilter" },
-        { rarity: "uncommon", id: "", image: "" }
+        { rarity: "uncommon", id: "", image: "" },
+        { rarity: "uncommon", id: "", image: "" },
       ]
     },
     {
@@ -1250,45 +1293,74 @@ window.REROLL_DATA = {
   title: "Uniform", subtitle: "Shirt + Pants (Satu Set)", icon: "uniform",
   placeholder: { shirt: "shirt", pants: "pants" },
   items: [
-    { rarity: "common", name: "Default",
+    { rarity: "common", name: "Nama",
+    shirt: { id: "", image: "" },
+    pants: { id: "", image: "" } },
+
+    { rarity: "uncommon", name: "Default",
       shirt: { id: "107705089764870", image: "https://tr.rbxcdn.com/180DAY-046f9944e69699d6e18dd786cb3676c7/420/420/Shirt/Webp/noFilter" },
       pants: { id: "119150852356677", image: "https://tr.rbxcdn.com/180DAY-0e0e789ea42c60b4e6a7c08df9d444a3/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "uncommon", name: "School set 1",
+      { rarity: "uncommon", name: "Nama",
+      shirt: { id: "17223659532", image: "https://tr.rbxcdn.com/180DAY-6baf6b9cc3e349d520c81edae15c818c/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "7783996124", image: "https://tr.rbxcdn.com/180DAY-775c07ba9c07b5289a1ddc245aa22a90/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "uncommon", name: "Pramuka",
+      shirt: { id: "113669685941259", image: "https://tr.rbxcdn.com/180DAY-cc9f7097035810f2373ec9029a17f086/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "127634802656605", image: "https://tr.rbxcdn.com/180DAY-f8a3a73f6b3f0149993fba5f06bf6612/420/420/Pants/Webp/noFilter" } },
+
+ { rarity: "uncommon", name: "guru",
+      shirt: { id: "136723350540913", image: "https://tr.rbxcdn.com/180DAY-fbafbb435476e6db2e85d25a13cd1ce9/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "6378221083", image: "https://tr.rbxcdn.com/180DAY-5f5e040785a255c5951a28c58dbee57f/420/420/Pants/Webp/noFilter" } },
+
+
+    { rarity: "epic", name: "School set 1",
       shirt: { id: "77851881450972", image: "https://tr.rbxcdn.com/180DAY-d2c9099564f63e2d7c72f21d00acc8c1/420/420/Shirt/Webp/noFilter" },
       pants: { id: "96117830429367", image: "https://tr.rbxcdn.com/180DAY-722143b0a873f28501b5915a0171d669/420/420/Pants/Webp/noFilter" } },
+
+      { rarity: "epic", name: "School set 1",
+      shirt: { id: "132494407511812", image: "https://tr.rbxcdn.com/180DAY-10efdd75dd0c9f6c22b3f932962a7ffc/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "99972434465851", image: "https://tr.rbxcdn.com/180DAY-75afa43955c807a575df69f992bed30a/420/420/Pants/Webp/noFilter" } },
+
+      { rarity: "epic", name: "School set 1",
+      shirt: { id: "115056634584357", image: "https://tr.rbxcdn.com/180DAY-ba49035b54957cd341a02ea454e23a3e/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "95011091467628", image: "https://tr.rbxcdn.com/180DAY-224a6040be0d8a178ea408613743bd40/420/420/Pants/Webp/noFilter" } },
+
+{ rarity: "epic", name: "School set 1",
+      shirt: { id: "16239690299", image: "https://tr.rbxcdn.com/180DAY-b7646f95700c5b051e31adde99ed47a6/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "16215002024", image: "https://tr.rbxcdn.com/180DAY-22b1bebffd6884a90fb58960dd2f0dd1/420/420/Pants/Webp/noFilter" } },
 
     { rarity: "epic", name: "School set 2",
       shirt: { id: "137082907575439", image: "https://tr.rbxcdn.com/180DAY-a13ce13bf3e94b4cfcf5df5859e645d2/420/420/Shirt/Webp/noFilter" },
       pants: { id: "95011091467628", image: "https://tr.rbxcdn.com/180DAY-224a6040be0d8a178ea408613743bd40/420/420/Pants/Webp/noFilter" } },
 
+      { rarity: "epic", name: "Nama",
+      shirt: { id: "102007492582992", image: "https://tr.rbxcdn.com/180DAY-01094f4eda34af2e531f9bba9774bc6b/420/420/Shirt/Webp/noFilter" },
+      pants: { id: "133599110473579", image: "https://tr.rbxcdn.com/180DAY-679758bf55518f50e3f16d409384bca1/420/420/Pants/Webp/noFilter" } },
+      
+      { rarity: "epic", name: "Nama",
+        shirt: { id: "124306264241954", image: "https://tr.rbxcdn.com/180DAY-85a7cb280005225e4cfd64dc2d87d372/420/420/Shirt/Webp/noFilter" },
+        pants: { id: "12493237188", image: "https://tr.rbxcdn.com/180DAY-71ef97305e82af2afa5f2c619603f639/420/420/Pants/Webp/noFilter" } },
+
     { rarity: "legend", name: "School set 3",
       shirt: { id: "71763211284719", image: "https://tr.rbxcdn.com/180DAY-65808386e6b0b4c6ab4bd38b95fe03e1/420/420/Shirt/Webp/noFilter" },
       pants: { id: "95011091467628", image: "https://tr.rbxcdn.com/180DAY-224a6040be0d8a178ea408613743bd40/420/420/Pants/Webp/noFilter" } },
 
-    { rarity: "unknown", name: "Nama",
-      shirt: { id: "124306264241954", image: "https://tr.rbxcdn.com/180DAY-85a7cb280005225e4cfd64dc2d87d372/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "12493237188", image: "https://tr.rbxcdn.com/180DAY-71ef97305e82af2afa5f2c619603f639/420/420/Pants/Webp/noFilter" } },
-      
-      { rarity: "unknown", name: "Nama",
+      { rarity: "legend", name: "Nama",
       shirt: { id: "16753788629", image: "https://tr.rbxcdn.com/180DAY-0e18cb5a97892996eac36407cdc8644c/420/420/Shirt/Webp/noFilter" },
       pants: { id: "8607545907", image: "https://tr.rbxcdn.com/180DAY-07d82ab3d1d750fe89dda682226c06c6/420/420/Pants/Webp/noFilter" } },
       
-      { rarity: "unknown", name: "Nama",
-      shirt: { id: "17223659532", image: "https://tr.rbxcdn.com/180DAY-6baf6b9cc3e349d520c81edae15c818c/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "7783996124", image: "https://tr.rbxcdn.com/180DAY-775c07ba9c07b5289a1ddc245aa22a90/420/420/Pants/Webp/noFilter" } },
-      
-      { rarity: "unknown", name: "Nama",
-      shirt: { id: "102007492582992", image: "https://tr.rbxcdn.com/180DAY-01094f4eda34af2e531f9bba9774bc6b/420/420/Shirt/Webp/noFilter" },
-      pants: { id: "133599110473579", image: "https://tr.rbxcdn.com/180DAY-679758bf55518f50e3f16d409384bca1/420/420/Pants/Webp/noFilter" } },
-
-      { rarity: "unknown", name: "Nama",
+      { rarity: "legend", name: "Nama",
       shirt: { id: "12663822471", image: "https://tr.rbxcdn.com/180DAY-52d4c495b35998c809d27f8edafffdd4/420/420/Shirt/Webp/noFilter" },
       pants: { id: "125695565295118", image: "https://tr.rbxcdn.com/180DAY-64ba2344ab9c7a4674fab3832dc2024a/420/420/Pants/Webp/noFilter" } },
 
-      { rarity: "unknown", name: "Nama",
-      shirt: { id: "", image: "" },
-      pants: { id: "", image: "" } },
+      { rarity: "unknown", name: "elite",
+          shirt: { id: "135116325860392", image: "https://tr.rbxcdn.com/180DAY-f5b57a484f3d2e9ad3afbf28a9dc77ff/420/420/Shirt/Webp/noFilter" },
+          pants: { id: "17122896197", image: "https://tr.rbxcdn.com/180DAY-945cb08ded6ff5806e27344efd73125f/420/420/Pants/Webp/noFilter" } },
+        
+      
+
+
 
   ]
 },
